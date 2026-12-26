@@ -6,7 +6,7 @@ This is where I share a bit of that journey, from small experiments to projects 
 
 ## 💻 My Tech Stack
 
-I mainly work with Java, Quarkus, and Angular, but I'm always happy to explore new languages and tools when the opportunity comes along.
+I spend most of my time working with Java, Quarkus, .NET, and SQL Server, but I also jump into Angular when there's frontend work to be done. I enjoy digging into data, building tools, and finding new ways to solve everyday problems with software.
 
 ## 🧪 Currently Exploring
 
