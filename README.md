@@ -19,7 +19,7 @@ I spend most of my time working with Java, Quarkus, .NET, and SQL Server, but I 
 
 ### 🛠️ [Rota](https://github.com/leo-tavares/rota)
 
-A lightweight desktop HTTP client for testing APIs on Windows 11, built in Rust. Rota has a light blue-green interface, request collections, and a searchable response viewer.
+I built Rota to make everyday API testing simpler. It’s a lightweight desktop app written in Rust for Windows 11 that lets me send requests, inspect responses, and keep related requests together.
 
 ### 🃏 MTG Arena Performance Tracker
 
